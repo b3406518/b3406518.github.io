@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>阿之相機店 - 專業攝影器材</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft JhengHei', Arial, sans-serif; line-height: 1.6; color: #333; }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white; padding: 1rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px; margin: 0 auto; padding: 0 20px;
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+        }
+
+        /* 橫幅修正：使用 png 並保留紫色濾鏡 */
+        .banner {
+            width: 100%; height: 400px;
+            background: linear-gradient(135deg, rgba(102,126,234,0.6) 0%, rgba(118,75,162,0.6) 100%), url('banner.png') center/cover no-repeat;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-size: 3rem; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #667eea; position: relative; padding-bottom: 15px; }
+        .section-title::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: linear-gradient(90deg, #667eea, #764ba2); border-radius: 2px; }
+
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        .product-card { background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s ease; }
+        .product-card:hover { transform: translateY(-10px); }
+
+        /* 商品圖片修正：改為 img 標籤並對應 png */
+        .product-image { width: 100%; height: 280px; object-fit: cover; border-bottom: 3px solid #667eea; display: block; }
+
+        .product-info { padding: 20px; }
+        .product-category { font-size: 0.85rem; color: #764ba2; font-weight: bold; margin-bottom: 8px; }
+        .product-name { font-size: 1.2rem; font-weight: bold; margin-bottom: 12px; color: #333; min-height: 50px; }
+        .product-price { font-size: 1.5rem; color: #667eea; font-weight: bold; }
+
+        .add-to-cart {
+            width: 100%; padding: 12px; margin-top: 15px; border: none; border-radius: 6px; cursor: pointer;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; font-weight: bold;
+        }
+
+        footer { background: #2d3748; color: white; text-align: center; padding: 30px 20px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo"><h1>📷 阿之相機店</h1></div>
+            <div class="contact-info">
+                <p>📍 臺北市信義區市府路45號</p>
+                <p>📞 0912-345-678</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="banner">專業攝影器材 · 值得信賴</div>
+
+    <div class="container">
+        <h2 class="section-title">精選商品</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="p1.png" class="product-image" alt="機身">
+                <div class="product-info">
+                    <div class="product-category">機身</div>
+                    <div class="product-name">CHIH Z9 body</div>
+                    <div class="product-price">NT$110,000</div>
+                    <button class="add-to-cart">加入購物車</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="p2.png" class="product-image" alt="鏡頭">
+                <div class="product-info">
+                    <div class="product-category">鏡頭</div>
+                    <div class="product-name">CHIH Z 70-200mm f/2.8 VR S</div>
+                    <div class="product-price">NT$82,900</div>
+                    <button class="add-to-cart">加入購物車</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="p3.jpg" class="product-image" alt="相機包">
+                <div class="product-info">
+                    <div class="product-category">相機包</div>
+                    <div class="product-name">雙肩後背相機包 黑色</div>
+                    <div class="product-price">NT$7,990</div>
+                    <button class="add-to-cart">加入購物車</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="p4.png" class="product-image" alt="配件">
+                <div class="product-info">
+                    <div class="product-category">配件組</div>
+                    <div class="product-name">256GB記憶卡 \ 原廠電池</div>
+                    <div class="product-price">NT$4,990</div>
+                    <button class="add-to-cart">加入購物車</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="p5.png" class="product-image" alt="腳架">
+                <div class="product-info">
+                    <div class="product-category">腳架</div>
+                    <div class="product-name">鋁合金三腳架</div>
+                    <div class="product-price">NT$4,280</div>
+                    <button class="add-to-cart">加入購物車</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>阿之相機店</strong> | 臺北市信義區市府路45號 | 0912-345-678</p>
+    </footer>
+</body>
+</html>
